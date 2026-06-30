@@ -73,7 +73,7 @@ Requisitos: Python 3.10+ con `numpy`, `scipy` y `matplotlib`.
 
 **Mario García Ibáñez** — Ingeniero Químico (Universidad Complutense de Madrid)
 
-- LinkedIn: [mario-garcía-ibáñez-procesos](https://www.linkedin.com/in/mario-garc%C3%ADa-ib%C3%A1%C3%B1ez-procesos/)
+- LinkedIn: [mario-garcía-ibáñez-procesos](https://www.linkedin.com/in/mario-garcia-ibanez/)
 - GitHub: [@mario-garcia-ibanez](https://github.com/mario-garcia-ibanez)
 - mariog.iban@gmail.com
 
